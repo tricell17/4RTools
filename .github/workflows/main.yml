@@ -1,0 +1,6 @@
+git checkout -b feature/autopot-10-potions
+# edit files: Model/AutopotConfig.cs, Forms/AutopotForm.cs (add methods above), wire up event handlers
+git add Model/AutopotConfig.cs Forms/AutopotForm.cs
+git commit -m "feat(autopot): support 10 potion slots and dynamic UI tabs"
+git push origin feature/autopot-10-potions
+# then open a Pull Request on GitHub from feature/autopot-10-potions into main
